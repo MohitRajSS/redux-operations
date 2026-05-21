@@ -1,70 +1,190 @@
-# Getting Started with Create React App
+# Redux Operations App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple yet powerful React application demonstrating Redux state management concepts through banking-style operations such as deposit and withdrawal.
 
-## Available Scripts
+This project showcases how React components interact with Redux using:
+- Actions
+- Reducers
+- Dispatch
+- Centralized Store Architecture
 
-In the project directory, you can run:
+---
 
-### `npm start`
+# 🚀 Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Deposit money
+- Withdraw money
+- Global state management using Redux
+- Centralized Redux store
+- React Hooks integration
+- Real-time UI updates
+- Clean and modular project structure
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+# 🛠️ Tech Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Frontend
+- React
 
-### `npm run build`
+## State Management
+- Redux
+- React Redux
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+# 📚 What This Project Demonstrates
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+This application helps understand core Redux concepts such as:
 
-### `npm run eject`
+- Global state management
+- Unidirectional data flow
+- Actions and action creators
+- Reducers
+- Dispatching actions
+- Store management
+- React Hooks with Redux
+- Component-to-store communication
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+# ⚙️ How Redux Works in This Project
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```text
+Component → Dispatch Action → Reducer → Store Update → UI Re-render
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Example operations:
+- User clicks Deposit
+- Action gets dispatched
+- Reducer updates state
+- Store updates globally
+- UI re-renders automatically
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+# 📂 Project Structure
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+src/
+│
+├── components/
+├── state/
+│   ├── actions/
+│   ├── reducers/
+│   ├── store.js
+│   └── index.js
+│
+├── App.js
+└── index.js
+```
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+# ▶️ Getting Started
 
-### Analyzing the Bundle Size
+## Clone the Repository
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash
+git clone https://github.com/MohitRajSS/redux-operations.git
+```
 
-### Making a Progressive Web App
+## Navigate to Project Directory
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```bash
+cd redux-operations
+```
 
-### Advanced Configuration
+## Install Dependencies
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```bash
+npm install
+```
 
-### Deployment
+## Run the Application
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```bash
+npm start
+```
 
-### `npm run build` fails to minify
+Open:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```bash
+http://localhost:3000
+```
+
+---
+
+# 📦 Available Scripts
+
+## Start Development Server
+
+```bash
+npm start
+```
+
+Runs the app in development mode.
+
+---
+
+## Run Tests
+
+```bash
+npm test
+```
+
+Launches the test runner in interactive watch mode.
+
+---
+
+## Build for Production
+
+```bash
+npm run build
+```
+
+Builds the app for production to the `build` folder.
+
+---
+
+# 🎯 Learning Outcomes
+
+By building this project, you can understand:
+- How Redux manages application-wide state
+- Why centralized state management is useful
+- How reducers update state predictably
+- How React and Redux integrate together
+- How actions trigger state updates
+
+---
+
+# 🔮 Future Improvements
+
+- Add Redux Toolkit
+- Add transaction history
+- Add persistent storage
+- Add authentication
+- Add TypeScript support
+- Deploy using Vercel
+- Improve UI styling
+
+---
+
+# 👨‍💻 Author
+
+## Mohit Raj Sutrave
+
+- GitHub: https://github.com/MohitRajSS
+- LinkedIn: https://www.linkedin.com/in/mohit-raj-sutrave-9b819031b
+
+---
+
+# ⭐ Contributing
+
+Contributions, suggestions, and improvements are always welcome!
+
+---
+
+# 📜 License
+
+This project is open source and available under the MIT License.
